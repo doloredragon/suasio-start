@@ -9,7 +9,7 @@ Działa na Macu i na Windowsie, w terminalu i w zakładce Code w aplikacji Claud
 1. Otwórz Claude Code (terminal albo zakładka Code w aplikacji Claude) i wklej to zdanie:
 
    ```
-   Zainstaluj pakiet suasio-start: pobierz archiwum https://github.com/doloredragon/suasio-start/archive/refs/heads/main.zip, rozpakuj je w folderze tymczasowym i skopiuj folder skills/porzadek-projektu do mojego katalogu skilli (~/.claude/skills na Macu, %USERPROFILE%\.claude\skills na Windowsie; załóż go, jeśli go nie ma), zastępując starą wersję, jeśli jest. Usuń archiwum i folder tymczasowy, a na koniec pokaż listę plików w zainstalowanym folderze skilla.
+   Zainstaluj pakiet suasio-start: pobierz archiwum https://github.com/doloredragon/suasio-start/archive/refs/heads/main.zip, rozpakuj je w folderze tymczasowym i skopiuj folder skills/porzadek-projektu do mojego katalogu skilli (~/.claude/skills na Macu, %USERPROFILE%\.claude\skills na Windowsie; załóż go, jeśli go nie ma), zastępując starą wersję, jeśli jest. Usuń archiwum i folder tymczasowy, a na koniec pokaż listę plików w zainstalowanym folderze skilla. Jeśli coś nie zadziała, sprawdź przyczynę i spróbuj innego sposobu, a mnie wytłumacz po polsku, prostymi słowami, co się stało i co mam kliknąć. Gdy po dwóch próbach dalej nie działa, napisz trzy zdania do wysłania Piotrowi: co robiłeś, jaki był komunikat, co sprawdziłeś.
    ```
 
    Claude zapyta o zgodę na pobranie i kopiowanie plików - zgódź się.

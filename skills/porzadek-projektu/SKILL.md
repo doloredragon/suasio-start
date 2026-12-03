@@ -96,6 +96,17 @@ Stan pokazuje rzeczywistość: zadanie, które użytkownik robi poza rozmową (w
 
 Krótko: co przeniesione (ile plików, dokąd), z jakich źródeł zbudowane pliki, 3-5 najważniejszych rzeczy ze stanu, lista faktów do potwierdzenia i czego nie udało się sprawdzić (np. brak konektora). Na końcu jedno zdanie: następnym razem wystarczy "zaktualizuj kontekst [projekt]".
 
+## Gdy coś nie działa
+
+Użytkownik nie jest programistą: problem rozwiązujesz sam, ile się da, a jemu dajesz jeden konkretny krok po polsku, bez żargonu.
+
+- **Brak konektora** (poczta, Fireflies, Slack, Asana): pracujesz dalej na tym, co jest, a w raporcie piszesz, że konektor podłącza się na claude.ai w Ustawieniach, w sekcji Konektory, a w Claude Code widać go po ponownym uruchomieniu. Nie ma go na liście do podłączenia - to sprawa dla administratora konta zespołowego.
+- **Folder nie istnieje albo jest pusty, choć w przeglądarce pliki są**: Dysk Google na komputerze się nie zsynchronizował albo folder nie jest dodany do synchronizacji. Poproś o sprawdzenie ikony Dysku (na Macu na górnym pasku, na Windowsie przy zegarze) i podanie ścieżki jeszcze raz.
+- **Plik się nie przenosi**: zwykle jest współdzielony od innej osoby. Zostaw go na miejscu, wpisz do raportu, idź dalej.
+- **Polecenie nie działa w tym systemie**: dobierz odpowiednik (PowerShell na Windowsie, terminal na Macu) albo zrób to narzędziami do plików.
+- **Skończył się limit konta**: postęp jest w plikach. Po resecie wystarczy napisać "jedziemy dalej z porządkiem projektu [X]" - zaczynasz od przeczytania tego, co już powstało.
+- **Dwie próby nie pomogły**: przestań próbować. Napisz trzy zdania do wysłania Piotrowi: co robiłeś, jaki był komunikat, co już sprawdziłeś.
+
 ## Pisownia
 
 Polskie znaki zawsze. Tylko zwykły myślnik (-), bez długich kresek, bo pliki bywają edytowane w Google Docs. Blok metadanych na początku pliku jako lista z myślnikami, bo luźne linie sklejają się w jeden akapit.
