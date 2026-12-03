@@ -6,17 +6,15 @@ Działa na Macu i na Windowsie, w terminalu i w zakładce Code w aplikacji Claud
 
 ## Instalacja
 
-Piotr wysyła Ci polecenie z kluczem dostępu. Klucz pozwala tylko czytać to jedno repo. Nie przekazuj go dalej.
-
-1. Otwórz Claude Code (terminal albo zakładka Code) i wklej polecenie od Piotra. Wygląda tak, tylko z kluczem w miejscu `[KLUCZ]`:
+1. Otwórz Claude Code (terminal albo zakładka Code w aplikacji Claude) i wklej to zdanie:
 
    ```
-   Zainstaluj pakiet suasio-start. Pobierz archiwum https://api.github.com/repos/doloredragon/suasio-start/zipball/main z nagłówkiem "Authorization: Bearer [KLUCZ]", rozpakuj je w folderze tymczasowym i skopiuj folder skills/porzadek-projektu do mojego katalogu skilli (~/.claude/skills na Macu, %USERPROFILE%\.claude\skills na Windowsie), zastępując starą wersję, jeśli jest. Usuń archiwum i folder tymczasowy, a na koniec pokaż listę plików w zainstalowanym folderze skilla.
+   Zainstaluj pakiet suasio-start: pobierz archiwum https://github.com/doloredragon/suasio-start/archive/refs/heads/main.zip, rozpakuj je w folderze tymczasowym i skopiuj folder skills/porzadek-projektu do mojego katalogu skilli (~/.claude/skills na Macu, %USERPROFILE%\.claude\skills na Windowsie; załóż go, jeśli go nie ma), zastępując starą wersję, jeśli jest. Usuń archiwum i folder tymczasowy, a na koniec pokaż listę plików w zainstalowanym folderze skilla.
    ```
 
-2. Zamknij Claude Code i otwórz go jeszcze raz. W nowej rozmowie wpisz `/` - na liście powinien być `porzadek-projektu`.
+   Claude zapyta o zgodę na pobranie i kopiowanie plików - zgódź się.
 
-Klucz działa krótko i służy tylko do instalacji. Zainstalowany skill działa dalej po jego wygaśnięciu.
+2. Zamknij Claude Code i otwórz go jeszcze raz. W nowej rozmowie wpisz `/` - na liście powinien być `porzadek-projektu`. Nie ma go - wyślij Piotrowi zrzut ekranu z ostatnim komunikatem.
 
 ## Pierwsze uruchomienie
 
@@ -28,7 +26,7 @@ Klucz działa krótko i służy tylko do instalacji. Zainstalowany skill działa
 
 ## Aktualizacje
 
-Gdy Piotr poprawi pakiet, wyśle nowe polecenie z nowym kluczem. Wklejasz je tak samo, a stara wersja zostaje zastąpiona.
+Gdy Piotr poprawi pakiet, da znać. Wklejasz to samo zdanie z instalacji, a stara wersja zostaje zastąpiona.
 
 ## Problem
 
