@@ -1,0 +1,11 @@
+{
+  "name": "suasio-start",
+  "owner": { "name": "Suasio" },
+  "plugins": [
+    {
+      "name": "suasio-start",
+      "source": "./",
+      "description": "Pakiet startowy pilotażu Claude Code w Suasio."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "suasio-start",
+  "version": "1.0.0",
+  "description": "Pakiet startowy pilotażu Claude Code w Suasio: porządkowanie projektu klienta (układ folderu i pliki kontekstu) oraz CLAUDE.md dla folderu roboczego.",
+  "author": { "name": "Suasio" }
+}
